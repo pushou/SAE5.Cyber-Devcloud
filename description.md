@@ -34,7 +34,8 @@ Après un run des attaques interne à chaque groupe, les équipes offensives éc
 ## Technologie
 - Votre infrastructure contiendra un serveur de logs (OpenWEC)
   (voir https://www.sstic.org/2023/presentation/openwec/) réceptacle des logs de vos serveurs windows.
-- Vous avez accès au modèle qwen27b par l'intermédiaire de votre clef api, il vous servira pour les serveurs MCP comme celui d'exegol. 
+- Vous avez accès au modèle qwen27b par l'intermédiaire de votre clef api, il vous servira pour les serveurs MCP comme celui d'exegol. Un compte rendu et des appréciations sont
+  attendus (prompts utilisés , détection des actions par les SIEM..)
 
 
 ## Livrables attendus
