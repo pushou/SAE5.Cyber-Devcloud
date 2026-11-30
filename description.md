@@ -34,20 +34,20 @@ Après un run des attaques interne à chaque groupe, les équipes offensives éc
 ## Technologie
 - Votre infrastructure contiendra un serveur de logs (OpenWEC)
   (voir https://www.sstic.org/2023/presentation/openwec/) réceptacle des logs de vos serveurs windows.
-  
+- Vous avez accès au modèle qwen27b par l'intermédiaire de votre clef api, il vous servira pour les serveurs MCP comme celui d'exegol. 
 
 
 ## Livrables attendus
 
 - Un compte rendu qui contiendra une synthèse du travail accompli. Une synthèse ce n'est pas un rapport. Elle doit être la plus efficace possible en peu de pages. Elle permettra à votre client de se faire une idée précise de votre travail et d'orienter ces choix défensifs.
  
-Elle ontiendra **sous forme synthétique** :
+Elle contiendra **sous forme synthétique** :
   * Un descriptif synthétique de ce que vous avez en oeuvre. (schéma, technos...)
   * Les résultats obtenus.
   * Un bilan chiffré et graphique de votre gestion du projet par personne et par tâche.
   * Un avis éclairé sur l'efficacité de votre détection avec un comparatif d'efficacité des différentes méthodes de détection.
   * Vos acquisitions personnelles et de groupes en termes de compétence avec un retour sur vos "Win/fail" pour préparer votre portfolio.
-
+  * Un retour sur l'IA , le pen test et le niveau de silence de votre IA.
 - A la suite de ce compte rendu pour délivrerez des annexes détaillant l'installation de votre environnement.
 
 * Dépôts Git pour la partie automatisation et déploiement des agents.
