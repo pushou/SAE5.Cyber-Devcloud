@@ -39,7 +39,7 @@ Après un run des attaques interne à chaque groupe, les équipes offensives éc
 
 
 ## Livrables attendus
-
+- Une soutenance d'une heure sur la SAE pour chaque groupe.
 - Un compte rendu qui contiendra une synthèse du travail accompli. Une synthèse ce n'est pas un rapport. Elle doit être la plus efficace possible en peu de pages. Elle permettra à votre client de se faire une idée précise de votre travail et d'orienter ces choix défensifs.
  
 Elle contiendra **sous forme synthétique** :
@@ -56,3 +56,4 @@ Elle contiendra **sous forme synthétique** :
 * Traces des installations et des configurations réalisées. Chaque annexe précisera son auteur et la durée de réalisation.
 
 l'ensemble des matériels devra être ré-initialisé avant la fin de la SAE. Un manquement à cette règle entraînera une pénalité sur l'appréciation de vos compétences.
+
